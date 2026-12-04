@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+   <title>تطبيق شات صغير مشفر 🌺🤗</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/1.jpg">
+
+</head>
+<body>
+
+    <!-- شاشة المرسل (أنتِ) -->
+    <div class="phone">
+        <div class="header">
+            <div>أنتِ 🌷🖤 <span id="typing-1" class="typing-indicator">تكتب الآن...</span></div>
+            <button class="clear-btn" onclick="clearAllChat()" title="مسح الشات بالكامل">🗑️</button>
+        </div>
+        <div class="chat-box" id="user1-chat"></div>
+        
+        <!-- قائمة الإيموجي -->
+        <div class="emoji-picker" id="emoji-1">
+            <span onclick="addEmoji(1, '🌷')">🌷</span>
+            <span onclick="addEmoji(1, '💖')">💖</span>
+            <span onclick="addEmoji(1, '😂')">😂</span>
+            <span onclick="addEmoji(1, '🥰')">🥰</span>
+            <span onclick="addEmoji(1, '✨')">✨</span>
+            <span onclick="addEmoji(1, '🖤')">🖤</span>
+            <span onclick="addEmoji(1, '🥺')">🥺</span>
+            <span onclick="addEmoji(1, '🌸')">🌸</span>
+        </div>
+
+        <div class="input-area">
+            <button class="emoji-btn" onclick="toggleEmoji(1)">😊</button>
+            <input type="text" id="user1-input" placeholder="اكتبي رسالة..." oninput="handleTyping(1)" onkeypress="handleEnter(event, 1)">
+            <button class="send-btn" onclick="sendMessage(1)">إرسال</button>
+        </div>
+    </div>
+
+    <!-- شاشة السيرفر -->
+    <div class="server-log" id="server-log">
+        <div class="server-header">
+            🔒 السيرفر (تشفير أوفلاين آمن)
+        </div>
+        <div id="server-content"></div>
+    </div>
+
+    <!-- شاشة المستقبل (صديقتك) -->
+    <div class="phone">
+        <div class="header">
+            <div>صديقتك 🌸🤍 <span id="typing-2" class="typing-indicator">تكتب الآن...</span></div>
+            <button class="clear-btn" onclick="clearAllChat()" title="مسح الشات بالكامل">🗑️</button>
+        </div>
+        <div class="chat-box" id="user2-chat"></div>
+
+        <!-- قائمة الإيموجي -->
+        <div class="emoji-picker" id="emoji-2">
+            <span onclick="addEmoji(2, '🌷')">🌷</span>
+            <span onclick="addEmoji(2, '💖')">💖</span>
+            <span onclick="addEmoji(2, '😂')">😂</span>
+            <span onclick="addEmoji(2, '🥰')">🥰</span>
+            <span onclick="addEmoji(2, '✨')">✨</span>
+            <span onclick="addEmoji(2, '🖤')">🖤</span>
+            <span onclick="addEmoji(2, '🥺')">🥺</span>
+            <span onclick="addEmoji(2, '🌸')">🌸</span>
+        </div>
+
+        <div class="input-area">
+            <button class="emoji-btn" onclick="toggleEmoji(2)">😊</button>
+            <input type="text" id="user2-input" placeholder="اكتبي رد..." oninput="handleTyping(2)" onkeypress="handleEnter(event, 2)">
+            <button class="send-btn" onclick="sendMessage(2)">إرسال</button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
